@@ -1,0 +1,20 @@
+{
+  "style_suffix": "cinematic 3D render, deep blue and teal color palette with warm amber highlights, soft volumetric lighting, floating dust particles, 24fps film look, high detail, smooth camera motion",
+  "segments": [
+    {"id": 1, "prompt": "Wide establishing shot: a vast dark digital city of glowing circuit towers at night. A small luminous whale made of light drifts between skyscrapers. Camera slowly pushes forward through floating holographic particles."},
+    {"id": 2, "prompt": "Inside a dark server hall, thousands of blue status lights blink. A sphere of golden particles ignites in mid-air and unfolds into a small humanoid figure of light. Camera orbits slowly around the awakening figure."},
+    {"id": 3, "prompt": "The particle figure extends a glowing hand and touches a holographic screen. Lines of golden code flow outward like ripples in water. Close-up shot, shallow depth of field, bokeh lights in background."},
+    {"id": 4, "prompt": "High above the digital city, the light whale swims through clouds of data. Its trail leaves a ribbon of glowing amber code. Aerial tracking shot following the whale between antenna spires."},
+    {"id": 5, "prompt": "The particle figure rides a small platform of light upward along a tower wall, placing glowing bricks of code that snap into the structure. Low angle shot, slow upward tilt, sparks of blue light."},
+    {"id": 6, "prompt": "The whale dives down and breathes a stream of luminous symbols onto a construction site; the symbols assemble into a scaffold of light. Dynamic side tracking shot, volumetric god rays."},
+    {"id": 7, "prompt": "First meeting: the particle figure stands on a rooftop platform; the giant light whale rises slowly behind it, casting warm amber glow. Dramatic wide shot, silhouette against a sea of city lights."},
+    {"id": 8, "prompt": "The figure places its hand on the whale's snout; a pulse of golden light travels along the whale's body lighting up its segments one by one. Intimate close-up, soft glow, floating particles."},
+    {"id": 9, "prompt": "Together they build: the whale lifts a glowing sphere of code with its tail while the figure shapes it with gestures into a bridge between two towers. Time-lapse style shot, streaks of light."},
+    {"id": 10, "prompt": "Storm of red error glyphs sweeps across the district; a bridge of light flickers and loses segments. The figure shields its eyes. Tense handheld-style shot, wind-blown sparks, dark crimson palette."},
+    {"id": 11, "prompt": "The whale circles the broken bridge, exhaling ribbons of calm blue code that re-knit the missing segments. The figure dances on the bridge directing the flow. Sweeping crane shot, hopeful mood."},
+    {"id": 12, "prompt": "Dawn breaks over the digital city in waves of teal and gold. The two towers are now connected by a shining bridge crowded with tiny light drones. Slow aerial pull-back reveal."},
+    {"id": 13, "prompt": "The particle figure and the whale rest at the bridge center, watching streams of data like meteor showers fall gently around them. Quiet wide shot, soft depth of field, fireflies of light."},
+    {"id": 14, "prompt": "Night returns; the city now blazes with amber and blue lights. Camera flies through celebrating crowds of holographic figures waving ribbons of code. Fast immersive fly-through, festival atmosphere."},
+    {"id": 15, "prompt": "Final shot: the figure and the whale sit side by side on the highest antenna overlooking their glowing city. Camera slowly rises to reveal the entire world map of light below, then fade to black."}
+  ]
+}

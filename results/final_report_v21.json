@@ -1,0 +1,22 @@
+{
+ "process": "per-clip fade(0.15/0.4)+48kHz -> concat copy -> dynamic loudnorm I=-14 TP=-1.5 LRA=7 + alimiter limit=0.84 level=disabled (audio-only re-encode, video copy)",
+ "note": "alimiter level=true 默认会自动增益顶爆限值，必须 level=disabled（实测踩坑）；two-pass linear 在 TP 已超标的母带上不可行",
+ "versions": {
+  "A_252s_keep_all": {
+   "file": "final_brand_film_v21_A.mp4",
+   "duration": "00:04:05.04",
+   "integrated_LUFS": "-14.7",
+   "LRA": "8.5",
+   "truePeak_dBFS": "-1.0",
+   "size_mb": 164.1
+  },
+  "B_228s_strict": {
+   "file": "final_brand_film_v21_B.mp4",
+   "duration": "00:03:41.01",
+   "integrated_LUFS": "-14.8",
+   "LRA": "8.4",
+   "truePeak_dBFS": "-1.4",
+   "size_mb": 145.8
+  }
+ }
+}

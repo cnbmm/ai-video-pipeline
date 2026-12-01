@@ -1,0 +1,14 @@
+agnes_a.key
+agnes.key
+*.key
+clips/
+clips_audio/
+clips_brand/
+clips_v21/
+norm_*/
+tmp_parts/
+*.master_*.mp4
+master_*.mp4
+concat_*.txt
+*.log
+__pycache__/
